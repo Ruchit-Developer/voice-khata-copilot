@@ -24,7 +24,10 @@ VERNACULAR_PHRASES: dict[str, str] = {
 }
 
 UNDO_KEYWORDS = ("galti", "undo", "wapas", "cancel", "hatao", "गलती", "वापस", "हटाओ")
-SUMMARY_KEYWORDS = ("sabka hisab", "all balance", "kul hisab", "daily summary", "sabka balance", "सबका हिसाब")
+SUMMARY_KEYWORDS = (
+    "sabka hisab", "sab ka hisab", "sabhi hisab", "sabhi ka hisab", "sabhi grahak",
+    "all balance", "kul hisab", "total hisab", "daily summary", "sabka balance", "सबका हिसाब",
+)
 BALANCE_KEYWORDS = ("hisab", "balance", "kitna", "baki hai", "batao", "हिसाब", "बकाया", "बताओ")
 JAMA_KEYWORDS = ("jama", "diye", "diya", "mile", "mila", "paid", "received", "जमा", "दिए", "दिया", "मिले", "मिला")
 UDHAR_KEYWORDS = ("udhar", "udhaar", "likho", "likh", "khate", "khata", "credit", "उधार", "उधर", "लिखो", "खाते", "खत")

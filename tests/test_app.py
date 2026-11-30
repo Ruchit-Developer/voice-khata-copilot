@@ -30,3 +30,6 @@ def test_end_to_end_disambiguation_and_compound_flow(monkeypatch, tmp_path):
     summary_res = controller.handle_transcript("sabka hisab batao")
     assert "Sabka kul hisab:" in summary_res[0]
     assert "Suresh: 150.00 rupaye" in summary_res[0]
+
+    sabhi_res = controller.handle_transcript("Sabhi grahak ke hisab batao.")
+    assert "Sabka kul hisab:" in sabhi_res[0]

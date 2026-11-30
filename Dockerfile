@@ -12,4 +12,6 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . .
 
-CMD ["python", "-m", "src.app"]
+EXPOSE 3000
+
+CMD ["python", "-m", "src.web_app"]

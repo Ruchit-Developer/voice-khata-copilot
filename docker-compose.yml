@@ -1,0 +1,8 @@
+services:
+  voice-khata:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - APP_ENV=mock
+      - DB_PATH=./khata_ledger.db
