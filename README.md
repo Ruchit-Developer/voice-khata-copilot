@@ -50,3 +50,8 @@ Set `APP_ENV=live` and `SARVAM_API_KEY` in `./.env` for real audio transcription
 ```powershell
 .\.venv\Scripts\python.exe -m src.app
 ```
+
+### One-Command Docker Start (Zero Secret Keys Required)
+```bash
+docker build -t voice-khata-copilot . && docker run -it --rm voice-khata-copilot
+```
